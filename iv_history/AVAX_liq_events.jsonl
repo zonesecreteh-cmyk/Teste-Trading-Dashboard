@@ -1,6 +1,3 @@
-{"ts": "2026-11-15T18:51:20.707255+00:00", "exchange": "OKX", "side": "long", "price": 7.149, "qty": 14.0, "usd": null}
-{"ts": "2026-11-15T20:31:49.845609+00:00", "exchange": "OKX", "side": "short", "price": 7.261, "qty": 168.6, "usd": null}
-{"ts": "2026-11-16T17:17:52.714819+00:00", "exchange": "OKX", "side": "short", "price": 7.214, "qty": 84.8, "usd": null}
 {"ts": "2026-11-16T23:30:48.743446+00:00", "exchange": "OKX", "side": "long", "price": 7.086, "qty": 6.6, "usd": null}
 {"ts": "2026-11-16T23:39:42.188318+00:00", "exchange": "OKX", "side": "long", "price": 7.052, "qty": 53.7, "usd": null}
 {"ts": "2026-11-17T18:10:52.769033+00:00", "exchange": "OKX", "side": "long", "price": 7.021, "qty": 2.5, "usd": null}
@@ -100,3 +97,20 @@
 {"ts": "2026-11-29T13:22:46.100637+00:00", "exchange": "OKX", "side": "short", "price": 6.422, "qty": 107.8, "usd": null}
 {"ts": "2026-11-29T13:23:21.093637+00:00", "exchange": "OKX", "side": "short", "price": 6.472, "qty": 31.9, "usd": null}
 {"ts": "2026-11-29T14:33:35.770074+00:00", "exchange": "OKX", "side": "short", "price": 6.48, "qty": 27.5, "usd": null}
+{"ts": "2026-11-29T21:27:59.782949+00:00", "exchange": "OKX", "side": "long", "price": 6.379, "qty": 1.8, "usd": null}
+{"ts": "2026-11-29T22:10:48.945987+00:00", "exchange": "OKX", "side": "long", "price": 6.295, "qty": 220.8, "usd": null}
+{"ts": "2026-11-29T22:39:53.602783+00:00", "exchange": "OKX", "side": "long", "price": 6.357, "qty": 16.9, "usd": null}
+{"ts": "2026-11-29T22:40:29.812833+00:00", "exchange": "OKX", "side": "long", "price": 6.299, "qty": 12.6, "usd": null}
+{"ts": "2026-11-29T22:48:46.087742+00:00", "exchange": "OKX", "side": "long", "price": 6.282, "qty": 11.7, "usd": null}
+{"ts": "2026-11-29T23:07:33.607730+00:00", "exchange": "OKX", "side": "long", "price": 6.257, "qty": 41.4, "usd": null}
+{"ts": "2026-11-30T00:34:18.966570+00:00", "exchange": "OKX", "side": "long", "price": 6.26, "qty": 21.2, "usd": null}
+{"ts": "2026-11-30T11:15:41.680044+00:00", "exchange": "OKX", "side": "long", "price": 6.313, "qty": 11.5, "usd": null}
+{"ts": "2026-11-30T12:08:29.315891+00:00", "exchange": "OKX", "side": "long", "price": 6.359, "qty": 2269.1, "usd": null}
+{"ts": "2026-11-30T13:40:11.764433+00:00", "exchange": "OKX", "side": "long", "price": 6.353, "qty": 3.7, "usd": null}
+{"ts": "2026-11-30T13:55:15.111531+00:00", "exchange": "OKX", "side": "long", "price": 6.347, "qty": 181.4, "usd": null}
+{"ts": "2026-11-30T13:57:44.925553+00:00", "exchange": "OKX", "side": "long", "price": 6.346, "qty": 182.7, "usd": null}
+{"ts": "2026-11-30T13:57:44.926058+00:00", "exchange": "OKX", "side": "long", "price": 6.345, "qty": 7.7, "usd": null}
+{"ts": "2026-11-30T14:08:47.974644+00:00", "exchange": "OKX", "side": "long", "price": 6.318, "qty": 7.8, "usd": null}
+{"ts": "2026-11-30T17:15:28.465152+00:00", "exchange": "OKX", "side": "short", "price": 6.445, "qty": 27.0, "usd": null}
+{"ts": "2026-11-30T18:32:48.644896+00:00", "exchange": "OKX", "side": "long", "price": 6.389, "qty": 14.2, "usd": null}
+{"ts": "2026-11-30T20:08:46.171402+00:00", "exchange": "OKX", "side": "long", "price": 6.353, "qty": 162.3, "usd": null}

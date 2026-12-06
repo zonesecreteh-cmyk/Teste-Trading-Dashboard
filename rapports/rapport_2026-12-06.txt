@@ -1,0 +1,134 @@
+RAPPORT FLOW ENGINE — 2026-12-06  [moteur 2026-08-26-k]
+====================================================================
+
+CONTEXTE : RISK-OFF  (vote -3 sur 4)
+  SPX 5j -1.30% · BTC 5j -23.05% · $ proxy 5j -0.00% · Or 5j +4.58%
+  Corrélation BTC/SPX : 0.36 sur 88j
+
+VERDICTS (horizon mensuel) :
+  BTC   BAISSIER  FAIBLE   score  -4.0 | GEX total -36.7M$ | spot 46,634.98 | max pain 58000.0
+  ETH   BAISSIER  FAIBLE   score  -4.0 | GEX total -4.3M$ | spot 1,449.04 | max pain 1700.0
+  SPY   NEUTRE    NEUTRE   score  -2.5 | GEX total -9015.6M$ | spot 723.78 | max pain 735.0
+  QQQ   NEUTRE    NEUTRE   score  +0.0 | GEX total -4566.0M$ | spot 648.4 | max pain 670.0
+  GC    NEUTRE    NEUTRE   score  +1.2 | GEX total 69.4M$ | spot 347.48 | max pain 350.0
+  — autres actifs avec signal :
+  DJX   BAISSIER  MODÉRÉE  score  -3.9
+
+A REGARDER EN PRIORITE :
+
+  --- BTC ---
+  [85] Regime d'AMPLIFICATION (gamma negatif)
+        GEX -22M$. Les dealers sont du mauvais cote du gamma : quand le prix monte ils doivent acheter, quand il baisse ils doivent vendre. Leur couverture POUSSE le mouvement au lieu de le freiner. Les bornes du jour : mur put $50,000 en bas, mur call $60,000 en haut.
+        -> Concretement : les cassures ont plus de chances d'aller au bout, les retours a la moyenne echouent plus souvent. Privilegier le suivi de tendance, entrer sur cassure plutot que sur repli. Elargir les stops (la volatilite realisee sera superieure a l'ordinaire) et reduire la taille pour compenser.
+        A surveiller : Un retour du GEX en territoire positif : le regime redeviendrait amorti.
+  [78] Poche de liquidations a 2.0% du spot
+        Environ 3,579M$ de positions shorts seraient liquidees vers $47,576 (au-dessus du spot). Estimation basee sur la distribution de levier, pas sur des positions reelles.
+        -> Concretement : si le prix atteint cette zone, les liquidations forcees alimentent le mouvement dans le sens de la hausse — c'est un accelerateur, pas un support. Deux implications : cette zone agit comme un aimant (le marche va souvent chercher la liquidite ou elle se trouve), et c'est le pire endroit pour placer un stop, car il sera balaye par la cascade. Placer les stops AU-DELA de la poche, pas dedans.
+        A surveiller : Le passage du prix dans la zone : si elle est traversee sans acceleration, l'estimation etait fausse ou la poche deja purgee.
+
+  --- ETH ---
+  [85] Regime d'AMPLIFICATION (gamma negatif)
+        GEX -3M$. Les dealers sont du mauvais cote du gamma : quand le prix monte ils doivent acheter, quand il baisse ils doivent vendre. Leur couverture POUSSE le mouvement au lieu de le freiner. Les bornes du jour : mur put $1,400 en bas, mur call $2,000 en haut.
+        -> Concretement : les cassures ont plus de chances d'aller au bout, les retours a la moyenne echouent plus souvent. Privilegier le suivi de tendance, entrer sur cassure plutot que sur repli. Elargir les stops (la volatilite realisee sera superieure a l'ordinaire) et reduire la taille pour compenser.
+        A surveiller : Un retour du GEX en territoire positif : le regime redeviendrait amorti.
+
+  --- SPY ---
+  [85] Regime d'AMPLIFICATION (gamma negatif)
+        GEX -5,834M$. Les dealers sont du mauvais cote du gamma : quand le prix monte ils doivent acheter, quand il baisse ils doivent vendre. Leur couverture POUSSE le mouvement au lieu de le freiner. Les bornes du jour : mur put $730 en bas, mur call $775 en haut.
+        -> Concretement : les cassures ont plus de chances d'aller au bout, les retours a la moyenne echouent plus souvent. Privilegier le suivi de tendance, entrer sur cassure plutot que sur repli. Elargir les stops (la volatilite realisee sera superieure a l'ordinaire) et reduire la taille pour compenser.
+        A surveiller : Un retour du GEX en territoire positif : le regime redeviendrait amorti.
+
+  --- QQQ ---
+  [85] Regime d'AMPLIFICATION (gamma negatif)
+        GEX -2,592M$. Les dealers sont du mauvais cote du gamma : quand le prix monte ils doivent acheter, quand il baisse ils doivent vendre. Leur couverture POUSSE le mouvement au lieu de le freiner. Les bornes du jour : mur put $650 en bas, mur call $715 en haut.
+        -> Concretement : les cassures ont plus de chances d'aller au bout, les retours a la moyenne echouent plus souvent. Privilegier le suivi de tendance, entrer sur cassure plutot que sur repli. Elargir les stops (la volatilite realisee sera superieure a l'ordinaire) et reduire la taille pour compenser.
+        A surveiller : Un retour du GEX en territoire positif : le regime redeviendrait amorti.
+
+CE QUI A CHANGÉ DEPUIS HIER :
+   !! [BTC] IV 30j -9.9 pts : 104.3% → 94.4%
+        -> hausse = le marché price plus de risque ; baisse = complaisance
+   !! [BTC] Flux client s'inverse : clients vendeurs nets d'options (-0.9M$)
+        -> les dealers prennent l'autre côté — leur hedge change de sens
+   !! [ETH] IV 30j -14.8 pts : 102.7% → 87.9%
+        -> hausse = le marché price plus de risque ; baisse = complaisance
+    · [ETH] Sens de la vol : clients vendeurs de volatilité (-20%)
+        -> détermine si les dealers sont long ou short vega
+   !! [SOL] IV 30j -18.6 pts : 125.2% → 106.6%
+        -> hausse = le marché price plus de risque ; baisse = complaisance
+   !! [SOL] Skew 25Δ s'inverse : -3.09 → +3.88
+        -> bascule entre demande de protection (puts) et spéculation (calls)
+   !! [XRP] Verdict : BAISSIER FAIBLE → NEUTRE NEUTRE
+        -> l'alignement des niveaux directionnels a changé
+   !! [XRP] Skew 25Δ s'inverse : -4.15 → +3.59
+        -> bascule entre demande de protection (puts) et spéculation (calls)
+   !! [AVAX] Verdict : BAISSIER FAIBLE → NEUTRE NEUTRE
+        -> l'alignement des niveaux directionnels a changé
+   !! [AVAX] IV 30j +11.8 pts : 84.7% → 96.5%
+        -> hausse = le marché price plus de risque ; baisse = complaisance
+   !! [AVAX] Skew 25Δ s'inverse : -7.00 → +3.51
+        -> bascule entre demande de protection (puts) et spéculation (calls)
+   !! [AVAX] Funding s'emballe : -21% → -32% annualisé
+        -> levier déséquilibré — risque de reversal / liquidations en cascade
+   !! [TRX] Verdict : BAISSIER FAIBLE → NEUTRE NEUTRE
+        -> l'alignement des niveaux directionnels a changé
+   !! [TRX] Max pain déplacé de -3.0% : $0 → $0
+        -> l'aimant du marché s'est déplacé — souvent après une grosse expiration
+   !! [TRX] Skew 25Δ s'inverse : -7.87 → +0.19
+        -> bascule entre demande de protection (puts) et spéculation (calls)
+   !! [HYPE] Verdict : BAISSIER FAIBLE → NEUTRE NEUTRE
+        -> l'alignement des niveaux directionnels a changé
+   !! [DJX] Verdict : NEUTRE NEUTRE → BAISSIER MODÉRÉE
+        -> l'alignement des niveaux directionnels a changé
+   !! [VIX] Max pain déplacé de -4.8% : $21 → $20
+        -> l'aimant du marché s'est déplacé — souvent après une grosse expiration
+   !! [XLF] IV 30j +6.2 pts : 18.2% → 24.4%
+        -> hausse = le marché price plus de risque ; baisse = complaisance
+  !!! [XLE] GEX passe NÉGATIF (amplification) : +17.1 → -7.6M$
+        -> les dealers changent de comportement : ils amplifient au lieu d'absorber (ou l'inverse)
+  !!! [XLE] Spot casse SOUS le gamma flip ($63)
+        -> au-dessus = marché amorti, en-dessous = mouvements amplifiés
+   !! [XLE] Max pain déplacé de +3.3% : $60 → $62
+        -> l'aimant du marché s'est déplacé — souvent après une grosse expiration
+   !! [SMH] Max pain déplacé de -3.1% : $490 → $475
+        -> l'aimant du marché s'est déplacé — souvent après une grosse expiration
+   !! [UNG] Max pain déplacé de +5.3% : $10 → $10
+        -> l'aimant du marché s'est déplacé — souvent après une grosse expiration
+   !! [UUP] Max pain déplacé de -3.3% : $30 → $29
+        -> l'aimant du marché s'est déplacé — souvent après une grosse expiration
+  !!! [EU 6E] Spot repasse AU-DESSUS le gamma flip ($81)
+        -> au-dessus = marché amorti, en-dessous = mouvements amplifiés
+   !! [HYG] Verdict : HAUSSIER FAIBLE → NEUTRE NEUTRE
+        -> l'alignement des niveaux directionnels a changé
+
+ALERTES :
+  ⚠ BTC: poche de liquidations shorts ~3578.9M$ à $47,576.0 (2.0% du spot)
+  ⚠ BTC: funding -32% annualisé -> levier déséquilibré, reversal possible
+  ⚠ BTC: OI calls en fort mouvement (+25633 / +8179 contrats vs 2026-12-05)
+  ⚠ ETH: OI calls en fort mouvement (+64059 / +17362 contrats vs 2026-12-05)
+  ⚠ SOL: poche de liquidations shorts ~397.2M$ à $63.198 (2.0% du spot)
+  ⚠ SOL: OI calls en fort mouvement (+80330 / +19410 contrats vs 2026-12-05)
+  ⚠ XRP: OI puts en fort mouvement (+2074000 / +2303000 contrats vs 2026-12-05)
+  ⚠ AVAX: funding -32% annualisé -> levier déséquilibré, reversal possible
+  ⚠ AVAX: volume sous-jacent x0.48 seulement -> mouvement peu credible, mefiance
+  ⚠ AVAX: OI calls en fort mouvement (+260900 / +95100 contrats vs 2026-12-05)
+  ⚠ TRX: OI calls en fort mouvement (+1730000 / +700000 contrats vs 2026-12-05)
+  ⚠ HYPE: poche de liquidations shorts ~228.9M$ à $63.845 (2.0% du spot)
+  ⚠ HYPE: OI calls en fort mouvement (+18840 / -1290 contrats vs 2026-12-05)
+  ⚠ RUT: spot à 0.2% du gamma flip -> zone de bascule de régime
+  ⚠ VIX: spot à 0.1% du gamma flip -> zone de bascule de régime
+  ⚠ XLE: spot à 0.4% du gamma flip -> zone de bascule de régime
+  ⚠ UUP: spot à 0.4% du gamma flip -> zone de bascule de régime
+  ⚠ JP 6J: spot à 0.9% du gamma flip -> zone de bascule de régime
+
+SANTÉ DES COLLECTEURS :
+  [OK ] Historique quotidien (daily.py)        2026-12-06 (aujourd'hui)
+  [OK ] Photos OI par strike                   2026-12-06 (aujourd'hui)
+  [OK ] Tape (signe empirique)                 2026-12-06 (aujourd'hui)
+  [OK ] IV quotidienne (rank/percentile)       2026-12-06 (aujourd'hui)
+  [OK ] Book total (courbe)                    2026-12-06 (aujourd'hui)
+  [OK ] Snapshots JSON (archive)               2026-12-06 (aujourd'hui)
+  [OK ] Footprint order flow (Binance, collecteur) 2026-12-06 20h29 UTC (aujourd'hui)
+  [OK ] Footprint — rattrapage archives officielles 89 complet(s) · 0 provisoire(s) · 0 manquant(s) (sur 89 jour(s) attendu(s)) (aujourd'hui)
+
+====================================================================
+Rappel : outil d'aide à la lecture du positionnement, pas un signal de trading.

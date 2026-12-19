@@ -1,170 +1,110 @@
-RAPPORT FLOW ENGINE — 2026-12-18  [moteur 2026-08-26-k]
+RAPPORT FLOW ENGINE — 2026-12-19  [moteur 2026-08-26-k]
 ====================================================================
 
-CONTEXTE : MIXTE  (vote +1 sur 4)
-  SPX 5j +1.34% · BTC 5j -4.61% · $ proxy 5j -0.00% · Or 5j -0.49%
-  Corrélation BTC/SPX : 0.36 sur 88j
+CONTEXTE : RISK-ON  (vote +3 sur 4)
+  SPX 5j +2.71% · BTC 5j +0.28% · $ proxy 5j -0.00% · Or 5j -1.95%
+  Corrélation BTC/SPX : 0.37 sur 88j
 
 VERDICTS (horizon mensuel) :
-  BTC   BAISSIER  FAIBLE   score  -4.0 | GEX total -43.2M$ | spot 45,736.64 | max pain 56000.0
-  ETH   NEUTRE    NEUTRE   score  +1.2 | GEX total -0.4M$ | spot 1,498.95 | max pain 1600.0
-  SPY   NEUTRE    NEUTRE   score  +0.0 | GEX total 1170.7M$ | spot 727.07 | max pain 720.0
-  QQQ   NEUTRE    NEUTRE   score  -2.1 | GEX total 1390.6M$ | spot 676.9 | max pain 665.0
-  GC    NEUTRE    NEUTRE   score  +0.0 | GEX total -358.5M$ | spot 334.89 | max pain 350.0
+  BTC   NEUTRE    NEUTRE   score  -2.7 | GEX total -32.6M$ | spot 46,896.81 | max pain 56000.0
+  ETH   NEUTRE    NEUTRE   score  +1.5 | GEX total 0.9M$ | spot 1,543.07 | max pain 1600.0
+  SPY   NEUTRE    NEUTRE   score  -0.3 | GEX total 1650.0M$ | spot 728.59 | max pain 720.0
+  QQQ   NEUTRE    NEUTRE   score  -2.9 | GEX total 1561.0M$ | spot 679.8 | max pain 665.0
+  GC    NEUTRE    NEUTRE   score  +0.0 | GEX total -365.5M$ | spot 334.98 | max pain 350.0
 
 A REGARDER EN PRIORITE :
 
   --- BTC ---
   [85] Regime d'AMPLIFICATION (gamma negatif)
-        GEX -27M$. Les dealers sont du mauvais cote du gamma : quand le prix monte ils doivent acheter, quand il baisse ils doivent vendre. Leur couverture POUSSE le mouvement au lieu de le freiner. Les bornes du jour : mur put $45,000 en bas, mur call $47,000 en haut.
+        GEX -22M$. Les dealers sont du mauvais cote du gamma : quand le prix monte ils doivent acheter, quand il baisse ils doivent vendre. Leur couverture POUSSE le mouvement au lieu de le freiner. Les bornes du jour : mur put $45,000 en bas, mur call $48,000 en haut.
         -> Concretement : les cassures ont plus de chances d'aller au bout, les retours a la moyenne echouent plus souvent. Privilegier le suivi de tendance, entrer sur cassure plutot que sur repli. Elargir les stops (la volatilite realisee sera superieure a l'ordinaire) et reduire la taille pour compenser.
         A surveiller : Un retour du GEX en territoire positif : le regime redeviendrait amorti.
-  [78] Poche de liquidations a 3.0% du spot
-        Environ 5,065M$ de positions shorts seraient liquidees vers $47,119 (au-dessus du spot). Estimation basee sur la distribution de levier, pas sur des positions reelles.
+  [78] Poche de liquidations a 2.0% du spot
+        Environ 5,307M$ de positions shorts seraient liquidees vers $47,852 (au-dessus du spot). Estimation basee sur la distribution de levier, pas sur des positions reelles.
         -> Concretement : si le prix atteint cette zone, les liquidations forcees alimentent le mouvement dans le sens de la hausse — c'est un accelerateur, pas un support. Deux implications : cette zone agit comme un aimant (le marche va souvent chercher la liquidite ou elle se trouve), et c'est le pire endroit pour placer un stop, car il sera balaye par la cascade. Placer les stops AU-DELA de la poche, pas dedans.
         A surveiller : Le passage du prix dans la zone : si elle est traversee sans acceleration, l'estimation etait fausse ou la poche deja purgee.
 
   --- ETH ---
-  [88] CHANGEMENT : Spot repasse AU-DESSUS le gamma flip ($1,472)
-        au-dessus = marché amorti, en-dessous = mouvements amplifiés
-        -> Bascule structurelle depuis hier. Toute lecture etablie la veille est a reevaluer : le comportement des dealers a change de nature, donc la strategie adaptee aussi.
-        A surveiller : La persistance du changement demain : un aller-retour d'un jour est souvent du bruit.
-  [78] Poche de liquidations a 2.0% du spot
-        Environ 3,692M$ de positions shorts seraient liquidees vers $1,529 (au-dessus du spot). Estimation basee sur la distribution de levier, pas sur des positions reelles.
+  [78] Poche de liquidations a 3.0% du spot
+        Environ 1,558M$ de positions shorts seraient liquidees vers $1,590 (au-dessus du spot). Estimation basee sur la distribution de levier, pas sur des positions reelles.
         -> Concretement : si le prix atteint cette zone, les liquidations forcees alimentent le mouvement dans le sens de la hausse — c'est un accelerateur, pas un support. Deux implications : cette zone agit comme un aimant (le marche va souvent chercher la liquidite ou elle se trouve), et c'est le pire endroit pour placer un stop, car il sera balaye par la cascade. Placer les stops AU-DELA de la poche, pas dedans.
         A surveiller : Le passage du prix dans la zone : si elle est traversee sans acceleration, l'estimation etait fausse ou la poche deja purgee.
 
   --- SPY ---
   [95] Spot COLLE au gamma flip
-        Le flip est a $721, soit 0.8% du spot. Le spot est AU-DESSUS ce niveau. C'est la frontiere exacte entre les deux regimes : au-dessus le marche est amorti, en dessous il est amplifie.
+        Le flip est a $719, soit 1.4% du spot. Le spot est AU-DESSUS ce niveau. C'est la frontiere exacte entre les deux regimes : au-dessus le marche est amorti, en dessous il est amplifie.
         -> Concretement : la nature meme du marche peut changer dans la journee. Une position prise maintenant peut se retrouver dans un regime oppose en quelques heures. Le plus sage est d'attendre la cassure et de trader DANS le nouveau regime : si ca casse par le bas, passer en mode tendance (le mouvement s'auto-entretient) ; si ca tient au-dessus, revenir en mode range.
-        A surveiller : Le franchissement franc de $721, confirme par du volume.
-  [88] CHANGEMENT : GEX passe POSITIF (amortissement) : -2115.5 → +2505.2M$
-        les dealers changent de comportement : ils amplifient au lieu d'absorber (ou l'inverse)
-        -> Bascule structurelle depuis hier. Toute lecture etablie la veille est a reevaluer : le comportement des dealers a change de nature, donc la strategie adaptee aussi.
-        A surveiller : La persistance du changement demain : un aller-retour d'un jour est souvent du bruit.
-  [88] CHANGEMENT : Spot repasse AU-DESSUS le gamma flip ($721)
-        au-dessus = marché amorti, en-dessous = mouvements amplifiés
-        -> Bascule structurelle depuis hier. Toute lecture etablie la veille est a reevaluer : le comportement des dealers a change de nature, donc la strategie adaptee aussi.
-        A surveiller : La persistance du changement demain : un aller-retour d'un jour est souvent du bruit.
+        A surveiller : Le franchissement franc de $719, confirme par du volume.
 
   --- GC ---
   [85] Regime d'AMPLIFICATION (gamma negatif)
-        GEX -361M$. Les dealers sont du mauvais cote du gamma : quand le prix monte ils doivent acheter, quand il baisse ils doivent vendre. Leur couverture POUSSE le mouvement au lieu de le freiner. Les bornes du jour : mur put $330 en bas, mur call $353 en haut.
+        GEX -367M$. Les dealers sont du mauvais cote du gamma : quand le prix monte ils doivent acheter, quand il baisse ils doivent vendre. Leur couverture POUSSE le mouvement au lieu de le freiner. Les bornes du jour : mur put $330 en bas, mur call $353 en haut.
         -> Concretement : les cassures ont plus de chances d'aller au bout, les retours a la moyenne echouent plus souvent. Privilegier le suivi de tendance, entrer sur cassure plutot que sur repli. Elargir les stops (la volatilite realisee sera superieure a l'ordinaire) et reduire la taille pour compenser.
         A surveiller : Un retour du GEX en territoire positif : le regime redeviendrait amorti.
 
 CE QUI A CHANGÉ DEPUIS HIER :
-   !! [BTC] Verdict : NEUTRE NEUTRE → BAISSIER FAIBLE
-        -> l'alignement des niveaux directionnels a changé
-   !! [BTC] IV 30j -5.4 pts : 67.2% → 61.8%
-        -> hausse = le marché price plus de risque ; baisse = complaisance
-  !!! [ETH] Spot repasse AU-DESSUS le gamma flip ($1,472)
-        -> au-dessus = marché amorti, en-dessous = mouvements amplifiés
-   !! [ETH] Flux client s'inverse : clients vendeurs nets d'options (-15.3M$)
+   !! [ETH] Flux client s'inverse : clients acheteurs nets d'options (+7.1M$)
         -> les dealers prennent l'autre côté — leur hedge change de sens
-    · [ETH] Sens de la vol : clients vendeurs de volatilité (-15%)
+    · [ETH] Sens de la vol : clients acheteurs de volatilité (+27%)
         -> détermine si les dealers sont long ou short vega
-   !! [AVAX] Max pain déplacé de +4.8% : $6 → $6
+   !! [AVAX] Max pain déplacé de +8.3% : $6 → $6
         -> l'aimant du marché s'est déplacé — souvent après une grosse expiration
-  !!! [SPX] GEX passe POSITIF (amortissement) : -27262.0 → +8105.7M$
-        -> les dealers changent de comportement : ils amplifient au lieu d'absorber (ou l'inverse)
-  !!! [SPX] Spot repasse AU-DESSUS le gamma flip ($7,273)
-        -> au-dessus = marché amorti, en-dessous = mouvements amplifiés
-  !!! [DJX] GEX passe NÉGATIF (amplification) : +7.5 → -4.1M$
-        -> les dealers changent de comportement : ils amplifient au lieu d'absorber (ou l'inverse)
-  !!! [DJX] Spot casse SOUS le gamma flip ($509)
-        -> au-dessus = marché amorti, en-dessous = mouvements amplifiés
-   !! [VIX] IV 30j +14.1 pts : 50.2% → 64.3%
-        -> hausse = le marché price plus de risque ; baisse = complaisance
-  !!! [SPY] GEX passe POSITIF (amortissement) : -2115.5 → +2505.2M$
-        -> les dealers changent de comportement : ils amplifient au lieu d'absorber (ou l'inverse)
-  !!! [SPY] Spot repasse AU-DESSUS le gamma flip ($721)
-        -> au-dessus = marché amorti, en-dessous = mouvements amplifiés
-  !!! [XLE] GEX passe POSITIF (amortissement) : -54.7 → +17.3M$
-        -> les dealers changent de comportement : ils amplifient au lieu d'absorber (ou l'inverse)
-  !!! [XLE] Spot repasse AU-DESSUS le gamma flip ($59)
-        -> au-dessus = marché amorti, en-dessous = mouvements amplifiés
-   !! [SMH] IV 30j -5.4 pts : 46.7% → 41.3%
-        -> hausse = le marché price plus de risque ; baisse = complaisance
-  !!! [EWQ] GEX passe POSITIF (amortissement) : -0.1 → -0.0M$
-        -> les dealers changent de comportement : ils amplifient au lieu d'absorber (ou l'inverse)
-   !! [EWQ] Verdict : NEUTRE NEUTRE → BAISSIER FAIBLE
+   !! [TRX] Verdict : NEUTRE NEUTRE → BAISSIER FAIBLE
         -> l'alignement des niveaux directionnels a changé
-   !! [EWQ] Max pain déplacé de -20.8% : $53 → $42
-        -> l'aimant du marché s'est déplacé — souvent après une grosse expiration
-   !! [EWQ] Skew 25Δ s'inverse : +8.37 → -16.27
-        -> bascule entre demande de protection (puts) et spéculation (calls)
-   !! [UNG] Verdict : NEUTRE NEUTRE → HAUSSIER FAIBLE
-        -> l'alignement des niveaux directionnels a changé
-  !!! [EU 6E] GEX passe POSITIF (amortissement) : -0.5 → -0.0M$
-        -> les dealers changent de comportement : ils amplifient au lieu d'absorber (ou l'inverse)
-  !!! [EU 6E] Spot casse SOUS le gamma flip ($106)
-        -> au-dessus = marché amorti, en-dessous = mouvements amplifiés
-   !! [TLT] Skew 25Δ s'inverse : +0.01 → +0.00
-        -> bascule entre demande de protection (puts) et spéculation (calls)
 
 ALERTES :
-  ⚠ BTC: 40.7% du gamma expire dans 7j (2026-12-25) -> régime instable après cette date
-  ⚠ BTC: poche de liquidations shorts ~5065.2M$ à $47,119.0 (3.0% du spot)
-  ⚠ BTC: OI calls en fort mouvement (+3536 / -3087 contrats vs 2026-12-17)
-  ⚠ ETH: 46.1% du gamma expire dans 7j (2026-12-25) -> régime instable après cette date
-  ⚠ ETH: poche de liquidations shorts ~3691.9M$ à $1,529.2 (2.0% du spot)
-  ⚠ ETH: OI puts en fort mouvement (+21346 / +25984 contrats vs 2026-12-17)
-  ⚠ SOL: 57.7% du gamma expire dans 7j (2026-12-25) -> régime instable après cette date
-  ⚠ SOL: poche de liquidations shorts ~440.7M$ à $58.746 (2.0% du spot)
-  ⚠ SOL: OI puts en fort mouvement (+1310 / +11710 contrats vs 2026-12-17)
-  ⚠ XRP: 52.7% du gamma expire dans 7j (2026-12-25) -> régime instable après cette date
-  ⚠ XRP: poche de liquidations longs ~73.7M$ à $0.74881 (2.8% du spot)
-  ⚠ XRP: OI calls en fort mouvement (+97000 / +21000 contrats vs 2026-12-17)
-  ⚠ AVAX: 77.1% du gamma expire dans 7j (2026-12-25) -> régime instable après cette date
-  ⚠ AVAX: OI calls en fort mouvement (+14900 / +9800 contrats vs 2026-12-17)
-  ⚠ TRX: 65.7% du gamma expire dans 7j (2026-12-25) -> régime instable après cette date
-  ⚠ TRX: OI calls en fort mouvement (+130000 / +40000 contrats vs 2026-12-17)
-  ⚠ HYPE: 89.1% du gamma expire dans 7j (2026-12-25) -> régime instable après cette date
-  ⚠ HYPE: poche de liquidations shorts ~147.8M$ à $67.206 (3.0% du spot)
-  ⚠ HYPE: activite options x2.3 vs moyenne 20j (49,560 contrats) -> attention inhabituelle sur cet actif
-  ⚠ HYPE: OI puts en fort mouvement (+7540 / +9460 contrats vs 2026-12-17)
-  ⚠ SPX: spot à 0.4% du gamma flip -> zone de bascule de régime
-  ⚠ SPX: OI puts en fort mouvement (-3169940 / -3194966 contrats vs 2026-12-17)
-  ⚠ NDX: activite options x2.16 vs moyenne 20j (26,934 contrats) -> attention inhabituelle sur cet actif
-  ⚠ NDX: OI calls en fort mouvement (-32172 / -22359 contrats vs 2026-12-17)
+  ⚠ BTC: 40.4% du gamma expire dans 6j (2026-12-25) -> régime instable après cette date
+  ⚠ BTC: poche de liquidations shorts ~5306.9M$ à $47,852.0 (2.0% du spot)
+  ⚠ BTC: volume sous-jacent x0.48 seulement -> mouvement peu credible, mefiance
+  ⚠ BTC: OI calls en fort mouvement (+20156 / +8865 contrats vs 2026-12-18)
+  ⚠ ETH: 48.9% du gamma expire dans 6j (2026-12-25) -> régime instable après cette date
+  ⚠ ETH: poche de liquidations shorts ~1558.2M$ à $1,590.0 (3.0% du spot)
+  ⚠ ETH: OI calls en fort mouvement (+75578 / +31753 contrats vs 2026-12-18)
+  ⚠ SOL: 64.6% du gamma expire dans 6j (2026-12-25) -> régime instable après cette date
+  ⚠ SOL: poche de liquidations shorts ~566.6M$ à $61.062 (2.0% du spot)
+  ⚠ SOL: OI calls en fort mouvement (+12960 / +10040 contrats vs 2026-12-18)
+  ⚠ XRP: 57.0% du gamma expire dans 6j (2026-12-25) -> régime instable après cette date
+  ⚠ XRP: poche de liquidations shorts ~221.5M$ à $0.80633 (2.1% du spot)
+  ⚠ XRP: OI puts en fort mouvement (-57000 / -117000 contrats vs 2026-12-18)
+  ⚠ AVAX: 76.6% du gamma expire dans 6j (2026-12-25) -> régime instable après cette date
+  ⚠ AVAX: OI puts en fort mouvement (-700 / +5600 contrats vs 2026-12-18)
+  ⚠ TRX: 64.3% du gamma expire dans 6j (2026-12-25) -> régime instable après cette date
+  ⚠ TRX: volume sous-jacent x0.5 seulement -> mouvement peu credible, mefiance
+  ⚠ TRX: OI calls en fort mouvement (-70000 / -30000 contrats vs 2026-12-18)
+  ⚠ HYPE: 88.2% du gamma expire dans 6j (2026-12-25) -> régime instable après cette date
+  ⚠ HYPE: poche de liquidations shorts ~206.9M$ à $68.267 (3.0% du spot)
+  ⚠ HYPE: volume sous-jacent x0.45 seulement -> mouvement peu credible, mefiance
+  ⚠ HYPE: OI calls en fort mouvement (+12950 / +6100 contrats vs 2026-12-18)
+  ⚠ SPX: spot à 0.5% du gamma flip -> zone de bascule de régime
+  ⚠ SPX: OI puts en fort mouvement (-131551 / -183801 contrats vs 2026-12-18)
+  ⚠ NDX: activite options x2.59 vs moyenne 20j (33,983 contrats) -> attention inhabituelle sur cet actif
   ⚠ RUT: spot à 0.7% du gamma flip -> zone de bascule de régime
-  ⚠ RUT: OI puts en fort mouvement (-137805 / -223743 contrats vs 2026-12-17)
-  ⚠ DJX: activite options x6.47 vs moyenne 20j (5,271 contrats) -> attention inhabituelle sur cet actif
-  ⚠ DJX: OI calls en fort mouvement (-12410 / -9578 contrats vs 2026-12-17)
-  ⚠ VIX: OI calls en fort mouvement (-532308 / +97097 contrats vs 2026-12-17)
-  ⚠ SPY: spot à 0.8% du gamma flip -> zone de bascule de régime
-  ⚠ SPY: OI calls en fort mouvement (-1257872 / -1048008 contrats vs 2026-12-17)
-  ⚠ QQQ: OI calls en fort mouvement (-1763649 / -1318598 contrats vs 2026-12-17)
-  ⚠ IWM: OI puts en fort mouvement (-972800 / -2036055 contrats vs 2026-12-17)
-  ⚠ DIA: OI calls en fort mouvement (-86394 / -78784 contrats vs 2026-12-17)
-  ⚠ XLF: OI puts en fort mouvement (-407439 / -751925 contrats vs 2026-12-17)
-  ⚠ XLE: activite options x1.86 vs moyenne 20j (196,252 contrats) -> attention inhabituelle sur cet actif
-  ⚠ XLE: OI puts en fort mouvement (-390096 / -506684 contrats vs 2026-12-17)
-  ⚠ XLK: OI puts en fort mouvement (-70095 / -141857 contrats vs 2026-12-17)
-  ⚠ SMH: activite options x1.63 vs moyenne 20j (306,964 contrats) -> attention inhabituelle sur cet actif
-  ⚠ SMH: OI puts en fort mouvement (-124808 / -199126 contrats vs 2026-12-17)
-  ⚠ EWG: OI puts en fort mouvement (-3441 / -8853 contrats vs 2026-12-17)
-  ⚠ GC: OI calls en fort mouvement (-704350 / -142331 contrats vs 2026-12-17)
-  ⚠ SLV: OI calls en fort mouvement (-279023 / -220608 contrats vs 2026-12-17)
-  ⚠ CL: OI calls en fort mouvement (-109488 / -102008 contrats vs 2026-12-17)
-  ⚠ UNG: OI calls en fort mouvement (-40368 / -15808 contrats vs 2026-12-17)
-  ⚠ UUP: OI puts en fort mouvement (-2703 / -6128 contrats vs 2026-12-17)
-  ⚠ JP 6J: OI calls en fort mouvement (-15156 / -2738 contrats vs 2026-12-17)
+  ⚠ RUT: activite options x1.6 vs moyenne 20j (89,472 contrats) -> attention inhabituelle sur cet actif
+  ⚠ DJX: activite options x5.0 vs moyenne 20j (5,351 contrats) -> attention inhabituelle sur cet actif
+  ⚠ SPY: OI calls en fort mouvement (+58666 / -45652 contrats vs 2026-12-18)
+  ⚠ QQQ: OI calls en fort mouvement (+19446 / -141 contrats vs 2026-12-18)
+  ⚠ IWM: OI puts en fort mouvement (-3719 / +6421 contrats vs 2026-12-18)
+  ⚠ XLF: OI puts en fort mouvement (-4281 / -6178 contrats vs 2026-12-18)
+  ⚠ XLE: OI calls en fort mouvement (-40684 / -27457 contrats vs 2026-12-18)
+  ⚠ SMH: activite options x1.85 vs moyenne 20j (359,632 contrats) -> attention inhabituelle sur cet actif
+  ⚠ SMH: OI calls en fort mouvement (-15964 / -869 contrats vs 2026-12-18)
+  ⚠ GC: OI calls en fort mouvement (+12371 / +309 contrats vs 2026-12-18)
+  ⚠ SLV: OI puts en fort mouvement (+17157 / +22984 contrats vs 2026-12-18)
+  ⚠ CL: OI calls en fort mouvement (+5145 / +1157 contrats vs 2026-12-18)
+  ⚠ JP 6J: spot à 1.0% du gamma flip -> zone de bascule de régime
   ⚠ TLT: spot à 0.4% du gamma flip -> zone de bascule de régime
-  ⚠ TLT: OI calls en fort mouvement (-1284892 / -583598 contrats vs 2026-12-17)
-  ⚠ HYG: OI puts en fort mouvement (-1045311 / -2025278 contrats vs 2026-12-17)
+  ⚠ TLT: OI puts en fort mouvement (+4310 / -25823 contrats vs 2026-12-18)
+  ⚠ HYG: OI puts en fort mouvement (+0 / -199356 contrats vs 2026-12-18)
 
 SANTÉ DES COLLECTEURS :
-  [OK ] Historique quotidien (daily.py)        2026-12-18 (aujourd'hui)
-  [OK ] Photos OI par strike                   2026-12-18 (aujourd'hui)
-  [OK ] Tape (signe empirique)                 2026-12-18 (aujourd'hui)
-  [OK ] IV quotidienne (rank/percentile)       2026-12-18 (aujourd'hui)
-  [OK ] Book total (courbe)                    2026-12-18 (aujourd'hui)
-  [OK ] Snapshots JSON (archive)               2026-12-18 (aujourd'hui)
-  [OK ] Footprint order flow (Binance, collecteur) 2026-12-18 20h30 UTC (0.01j)
-  [OK ] Footprint — rattrapage archives officielles 101 complet(s) · 0 provisoire(s) · 0 manquant(s) (sur 101 jour(s) attendu(s)) (aujourd'hui)
+  [OK ] Historique quotidien (daily.py)        2026-12-19 (aujourd'hui)
+  [OK ] Photos OI par strike                   2026-12-19 (aujourd'hui)
+  [OK ] Tape (signe empirique)                 2026-12-19 (aujourd'hui)
+  [OK ] IV quotidienne (rank/percentile)       2026-12-19 (aujourd'hui)
+  [OK ] Book total (courbe)                    2026-12-19 (aujourd'hui)
+  [OK ] Snapshots JSON (archive)               2026-12-19 (aujourd'hui)
+  [OK ] Footprint order flow (Binance, collecteur) 2026-12-19 20h14 UTC (aujourd'hui)
+  [OK ] Footprint — rattrapage archives officielles 102 complet(s) · 0 provisoire(s) · 0 manquant(s) (sur 102 jour(s) attendu(s)) (aujourd'hui)
 
 ====================================================================
 Rappel : outil d'aide à la lecture du positionnement, pas un signal de trading.

@@ -1,0 +1,109 @@
+RAPPORT FLOW ENGINE — 2026-12-20  [moteur 2026-08-26-k]
+====================================================================
+
+CONTEXTE : RISK-ON  (vote +2 sur 4)
+  SPX 5j +3.76% · BTC 5j +3.14% · $ proxy 5j -0.00% · Or 5j -0.09%
+  Corrélation BTC/SPX : 0.37 sur 88j
+
+VERDICTS (horizon mensuel) :
+  BTC   NEUTRE    NEUTRE   score  +0.0 | GEX total -36.2M$ | spot 46,839.16 | max pain 56000.0
+  ETH   NEUTRE    NEUTRE   score  +1.7 | GEX total 0.8M$ | spot 1,554.59 | max pain 1600.0
+  SPY   NEUTRE    NEUTRE   score  -0.4 | GEX total 1651.5M$ | spot 728.59 | max pain 720.0
+  QQQ   NEUTRE    NEUTRE   score  -3.4 | GEX total 1560.9M$ | spot 679.8 | max pain 665.0
+  GC    NEUTRE    NEUTRE   score  +0.0 | GEX total -365.5M$ | spot 334.98 | max pain 350.0
+
+A REGARDER EN PRIORITE :
+
+  --- BTC ---
+  [85] Regime d'AMPLIFICATION (gamma negatif)
+        GEX -26M$. Les dealers sont du mauvais cote du gamma : quand le prix monte ils doivent acheter, quand il baisse ils doivent vendre. Leur couverture POUSSE le mouvement au lieu de le freiner. Les bornes du jour : mur put $45,000 en bas, mur call $48,000 en haut.
+        -> Concretement : les cassures ont plus de chances d'aller au bout, les retours a la moyenne echouent plus souvent. Privilegier le suivi de tendance, entrer sur cassure plutot que sur repli. Elargir les stops (la volatilite realisee sera superieure a l'ordinaire) et reduire la taille pour compenser.
+        A surveiller : Un retour du GEX en territoire positif : le regime redeviendrait amorti.
+  [78] Poche de liquidations a 2.0% du spot
+        Environ 6,368M$ de positions shorts seraient liquidees vers $47,786 (au-dessus du spot). Estimation basee sur la distribution de levier, pas sur des positions reelles.
+        -> Concretement : si le prix atteint cette zone, les liquidations forcees alimentent le mouvement dans le sens de la hausse — c'est un accelerateur, pas un support. Deux implications : cette zone agit comme un aimant (le marche va souvent chercher la liquidite ou elle se trouve), et c'est le pire endroit pour placer un stop, car il sera balaye par la cascade. Placer les stops AU-DELA de la poche, pas dedans.
+        A surveiller : Le passage du prix dans la zone : si elle est traversee sans acceleration, l'estimation etait fausse ou la poche deja purgee.
+  [75] Expiration majeure dans 5j
+        41.9% du gamma total disparait le 2026-12-25 (5,162M$ de notionnel), max pain de cette echeance $58,000 (+23.8% du spot). Ce gamma est ce qui tient actuellement le prix.
+        -> Concretement, deux phases. AVANT : plus on approche, plus les dealers hedgent fort autour des gros strikes — le prix a tendance a etre 'epingle' pres du max pain de cette echeance, et la volatilite realisee reste contenue. APRES : ce gamma sort du book d'un coup, les dealers n'ont plus a hedger ces positions, et le marche est libere. Les mouvements post-expiration sont souvent plus amples. Ne pas construire de position longue duree sur les niveaux actuels : ils sont perimes apres cette date.
+        A surveiller : Recalculer tous les niveaux le 2026-12-25 au soir : flip, murs et max pain seront differents.
+
+  --- ETH ---
+  [78] Poche de liquidations a 3.0% du spot
+        Environ 3,598M$ de positions shorts seraient liquidees vers $1,602 (au-dessus du spot). Estimation basee sur la distribution de levier, pas sur des positions reelles.
+        -> Concretement : si le prix atteint cette zone, les liquidations forcees alimentent le mouvement dans le sens de la hausse — c'est un accelerateur, pas un support. Deux implications : cette zone agit comme un aimant (le marche va souvent chercher la liquidite ou elle se trouve), et c'est le pire endroit pour placer un stop, car il sera balaye par la cascade. Placer les stops AU-DELA de la poche, pas dedans.
+        A surveiller : Le passage du prix dans la zone : si elle est traversee sans acceleration, l'estimation etait fausse ou la poche deja purgee.
+  [75] Expiration majeure dans 5j
+        53.9% du gamma total disparait le 2026-12-25 (728M$ de notionnel), max pain de cette echeance $1,670 (+7.4% du spot). Ce gamma est ce qui tient actuellement le prix.
+        -> Concretement, deux phases. AVANT : plus on approche, plus les dealers hedgent fort autour des gros strikes — le prix a tendance a etre 'epingle' pres du max pain de cette echeance, et la volatilite realisee reste contenue. APRES : ce gamma sort du book d'un coup, les dealers n'ont plus a hedger ces positions, et le marche est libere. Les mouvements post-expiration sont souvent plus amples. Ne pas construire de position longue duree sur les niveaux actuels : ils sont perimes apres cette date.
+        A surveiller : Recalculer tous les niveaux le 2026-12-25 au soir : flip, murs et max pain seront differents.
+
+  --- SPY ---
+  [95] Spot COLLE au gamma flip
+        Le flip est a $718, soit 1.5% du spot. Le spot est AU-DESSUS ce niveau. C'est la frontiere exacte entre les deux regimes : au-dessus le marche est amorti, en dessous il est amplifie.
+        -> Concretement : la nature meme du marche peut changer dans la journee. Une position prise maintenant peut se retrouver dans un regime oppose en quelques heures. Le plus sage est d'attendre la cassure et de trader DANS le nouveau regime : si ca casse par le bas, passer en mode tendance (le mouvement s'auto-entretient) ; si ca tient au-dessus, revenir en mode range.
+        A surveiller : Le franchissement franc de $718, confirme par du volume.
+
+  --- GC ---
+  [85] Regime d'AMPLIFICATION (gamma negatif)
+        GEX -367M$. Les dealers sont du mauvais cote du gamma : quand le prix monte ils doivent acheter, quand il baisse ils doivent vendre. Leur couverture POUSSE le mouvement au lieu de le freiner. Les bornes du jour : mur put $330 en bas, mur call $353 en haut.
+        -> Concretement : les cassures ont plus de chances d'aller au bout, les retours a la moyenne echouent plus souvent. Privilegier le suivi de tendance, entrer sur cassure plutot que sur repli. Elargir les stops (la volatilite realisee sera superieure a l'ordinaire) et reduire la taille pour compenser.
+        A surveiller : Un retour du GEX en territoire positif : le regime redeviendrait amorti.
+
+CE QUI A CHANGÉ DEPUIS HIER :
+   !! [AVAX] Max pain déplacé de +6.6% : $6 → $6
+        -> l'aimant du marché s'est déplacé — souvent après une grosse expiration
+   !! [TRX] Verdict : BAISSIER FAIBLE → NEUTRE NEUTRE
+        -> l'alignement des niveaux directionnels a changé
+   !! [HYPE] Verdict : BAISSIER FAIBLE → NEUTRE NEUTRE
+        -> l'alignement des niveaux directionnels a changé
+   !! [UNG] Verdict : HAUSSIER FAIBLE → NEUTRE NEUTRE
+        -> l'alignement des niveaux directionnels a changé
+   !! [TLT] Skew 25Δ s'inverse : -0.08 → +0.05
+        -> bascule entre demande de protection (puts) et spéculation (calls)
+
+ALERTES :
+  ⚠ BTC: 41.9% du gamma expire dans 5j (2026-12-25) -> régime instable après cette date
+  ⚠ BTC: poche de liquidations shorts ~6367.9M$ à $47,786.0 (2.0% du spot)
+  ⚠ BTC: volume sous-jacent x0.42 seulement -> mouvement peu credible, mefiance
+  ⚠ ETH: 53.9% du gamma expire dans 5j (2026-12-25) -> régime instable après cette date
+  ⚠ ETH: poche de liquidations shorts ~3598.0M$ à $1,601.5 (3.0% du spot)
+  ⚠ ETH: volume sous-jacent x0.43 seulement -> mouvement peu credible, mefiance
+  ⚠ ETH: OI puts en fort mouvement (+4785 / -11357 contrats vs 2026-12-19)
+  ⚠ SOL: 64.8% du gamma expire dans 5j (2026-12-25) -> régime instable après cette date
+  ⚠ SOL: poche de liquidations shorts ~207.6M$ à $61.507 (2.0% du spot)
+  ⚠ SOL: volume sous-jacent x0.47 seulement -> mouvement peu credible, mefiance
+  ⚠ SOL: OI calls en fort mouvement (+38140 / +2940 contrats vs 2026-12-19)
+  ⚠ XRP: 56.3% du gamma expire dans 5j (2026-12-25) -> régime instable après cette date
+  ⚠ XRP: poche de liquidations shorts ~233.6M$ à $0.81164 (2.7% du spot)
+  ⚠ XRP: volume sous-jacent x0.45 seulement -> mouvement peu credible, mefiance
+  ⚠ XRP: OI calls en fort mouvement (+43000 / -5000 contrats vs 2026-12-19)
+  ⚠ AVAX: 76.7% du gamma expire dans 5j (2026-12-25) -> régime instable après cette date
+  ⚠ AVAX: volume sous-jacent x0.5 seulement -> mouvement peu credible, mefiance
+  ⚠ TRX: 64.3% du gamma expire dans 5j (2026-12-25) -> régime instable après cette date
+  ⚠ TRX: OI calls en fort mouvement (+650000 / +290000 contrats vs 2026-12-19)
+  ⚠ HYPE: 87.4% du gamma expire dans 5j (2026-12-25) -> régime instable après cette date
+  ⚠ HYPE: poche de liquidations shorts ~239.7M$ à $69.039 (3.0% du spot)
+  ⚠ HYPE: volume sous-jacent x0.5 seulement -> mouvement peu credible, mefiance
+  ⚠ HYPE: OI calls en fort mouvement (+19100 / +1650 contrats vs 2026-12-19)
+  ⚠ SPX: spot à 0.5% du gamma flip -> zone de bascule de régime
+  ⚠ NDX: activite options x2.41 vs moyenne 20j (33,983 contrats) -> attention inhabituelle sur cet actif
+  ⚠ RUT: spot à 0.6% du gamma flip -> zone de bascule de régime
+  ⚠ DJX: activite options x4.02 vs moyenne 20j (5,351 contrats) -> attention inhabituelle sur cet actif
+  ⚠ SMH: activite options x1.77 vs moyenne 20j (359,632 contrats) -> attention inhabituelle sur cet actif
+  ⚠ JP 6J: spot à 0.9% du gamma flip -> zone de bascule de régime
+  ⚠ TLT: spot à 0.3% du gamma flip -> zone de bascule de régime
+  ⚠ HYG: spot à 1.0% du gamma flip -> zone de bascule de régime
+
+SANTÉ DES COLLECTEURS :
+  [OK ] Historique quotidien (daily.py)        2026-12-20 (aujourd'hui)
+  [OK ] Photos OI par strike                   2026-12-20 (aujourd'hui)
+  [OK ] Tape (signe empirique)                 2026-12-20 (aujourd'hui)
+  [OK ] IV quotidienne (rank/percentile)       2026-12-20 (aujourd'hui)
+  [OK ] Book total (courbe)                    2026-12-20 (aujourd'hui)
+  [OK ] Snapshots JSON (archive)               2026-12-20 (aujourd'hui)
+  [OK ] Footprint order flow (Binance, collecteur) 2026-12-20 20h29 UTC (aujourd'hui)
+  [OK ] Footprint — rattrapage archives officielles 103 complet(s) · 0 provisoire(s) · 0 manquant(s) (sur 103 jour(s) attendu(s)) (aujourd'hui)
+
+====================================================================
+Rappel : outil d'aide à la lecture du positionnement, pas un signal de trading.

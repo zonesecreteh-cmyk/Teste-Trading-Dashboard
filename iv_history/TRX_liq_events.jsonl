@@ -7,3 +7,6 @@
 {"ts": "2026-12-15T23:15:27.679595+00:00", "exchange": "OKX", "side": "long", "price": 0.27989, "qty": 0.23, "usd": null}
 {"ts": "2026-12-18T21:55:13.536972+00:00", "exchange": "OKX", "side": "long", "price": 0.28148, "qty": 0.2, "usd": null}
 {"ts": "2026-12-20T16:23:48.698392+00:00", "exchange": "OKX", "side": "short", "price": 0.28045, "qty": 0.07, "usd": null}
+{"ts": "2026-12-20T22:25:41.862707+00:00", "exchange": "OKX", "side": "long", "price": 0.27953, "qty": 2.0, "usd": null}
+{"ts": "2026-12-21T01:03:52.324398+00:00", "exchange": "OKX", "side": "long", "price": 0.27902, "qty": 1.17, "usd": null}
+{"ts": "2026-12-21T16:00:15.573257+00:00", "exchange": "OKX", "side": "long", "price": 0.27997, "qty": 0.07, "usd": null}

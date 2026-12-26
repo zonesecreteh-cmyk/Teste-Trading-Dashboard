@@ -2211,3 +2211,4 @@
 {"ts": "2026-12-26T18:38:50.297794+00:00", "exchange": "OKX", "side": "short", "price": 60.38, "qty": 1.16, "usd": null}
 {"ts": "2026-12-26T18:38:50.300326+00:00", "exchange": "OKX", "side": "short", "price": 60.39, "qty": 1.64, "usd": null}
 {"ts": "2026-12-26T18:38:51.373990+00:00", "exchange": "OKX", "side": "short", "price": 60.41, "qty": 2.51, "usd": null}
+{"ts": "2026-12-26T20:32:36.665725+00:00", "exchange": "OKX", "side": "short", "price": 60.25, "qty": 274.04, "usd": null}
